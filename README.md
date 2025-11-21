@@ -86,4 +86,4 @@ To organize content on a website or app so users can find it easily.
 - Organized content using information architecture.  
 - Overall, the lab helped understand UI/UX and how to design better apps and websites.
 
-**GitHub Repository URL:** `[Insert your GitHub Repo URL here]`
+
